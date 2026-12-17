@@ -193,6 +193,7 @@ let AdminService = class AdminService {
             isFeatured: !!product.isFeatured,
             isOnOffer: !!isOnOfferValue,
             isNewArrival: !!product.isNewArrival,
+            isInShipment: !!product.isInShipment,
             isPopularWine: !!product.isPopularWine,
             requiresAgeVerification: !!product.requiresAgeVerification,
         };
@@ -358,6 +359,9 @@ let AdminService = class AdminService {
         }
         if (productData.isNewArrival !== undefined) {
             mergedProduct.isNewArrival = !!productData.isNewArrival;
+        }
+        if (productData.isInShipment !== undefined) {
+            mergedProduct.isInShipment = !!productData.isInShipment;
         }
         if (productData.isFeatured !== undefined) {
             mergedProduct.isFeatured = !!productData.isFeatured;

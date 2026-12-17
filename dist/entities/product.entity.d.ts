@@ -38,6 +38,7 @@ export declare class Product {
     isFeatured: boolean;
     isOnOffer: boolean;
     isNewArrival: boolean;
+    isInShipment: boolean;
     isPopularWine: boolean;
     requiresAgeVerification: boolean;
     category: any;

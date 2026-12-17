@@ -169,6 +169,7 @@ export class AdminService {
       isFeatured: !!product.isFeatured,
       isOnOffer: !!isOnOfferValue, // Use the explicitly checked value
       isNewArrival: !!(product as any).isNewArrival,
+      isInShipment: !!(product as any).isInShipment,
       isPopularWine: !!product.isPopularWine,
       requiresAgeVerification: !!product.requiresAgeVerification,
     };
@@ -364,6 +365,9 @@ export class AdminService {
     }
     if (productData.isNewArrival !== undefined) {
       (mergedProduct as any).isNewArrival = !!productData.isNewArrival;
+    }
+    if (productData.isInShipment !== undefined) {
+      (mergedProduct as any).isInShipment = !!productData.isInShipment;
     }
     if (productData.isFeatured !== undefined) {
       mergedProduct.isFeatured = !!productData.isFeatured;

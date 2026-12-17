@@ -35,6 +35,7 @@ let Product = class Product {
     isFeatured;
     isOnOffer;
     isNewArrival;
+    isInShipment;
     isPopularWine;
     requiresAgeVerification;
     category;
@@ -133,6 +134,10 @@ __decorate([
     (0, typeorm_1.Column)({ default: false }),
     __metadata("design:type", Boolean)
 ], Product.prototype, "isNewArrival", void 0);
+__decorate([
+    (0, typeorm_1.Column)({ default: false }),
+    __metadata("design:type", Boolean)
+], Product.prototype, "isInShipment", void 0);
 __decorate([
     (0, typeorm_1.Column)({ default: false }),
     __metadata("design:type", Boolean)

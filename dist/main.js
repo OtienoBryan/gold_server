@@ -11,14 +11,14 @@ async function bootstrap() {
                 'http://localhost:5173',
                 'http://127.0.0.1:5173',
                 'http://localhost:8080',
-                'https://www.drinksavenue.co.ke',
-                'https://drinksavenue.co.ke',
+                'https://www.goldstandardcars.co.ke',
+                'https://goldstandardcars.co.ke',
             ];
             const isAllowed = !origin ||
                 allowed.includes(origin) ||
                 /https?:\/\/.*\.vercel\.app$/.test(origin) ||
-                /^https?:\/\/(www\.)?drinksavenue\.co\.ke$/.test(origin) ||
-                /^https?:\/\/143\.110\.191\.116(?::\d+)?$/.test(origin);
+                /^https?:\/\/(www\.)?goldstandardcars\.co\.ke$/.test(origin) ||
+                /^https?:\/\/137\.184\.12\.97(?::\d+)?$/.test(origin);
             callback(null, isAllowed);
         },
         methods: ['GET', 'POST', 'PUT', 'DELETE', 'PATCH', 'OPTIONS'],

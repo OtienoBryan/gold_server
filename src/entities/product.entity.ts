@@ -84,6 +84,9 @@ export class Product {
   isNewArrival: boolean;
 
   @Column({ default: false })
+  isInShipment: boolean;
+
+  @Column({ default: false })
   isPopularWine: boolean;
 
   @Column({ default: false })

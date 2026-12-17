@@ -62,6 +62,7 @@ export declare class AdminController {
         rating: number;
         reviewCount: number;
         isNewArrival: boolean;
+        isInShipment: boolean;
         category: any;
         categoryId: number;
         subcategory: any;
@@ -79,6 +80,7 @@ export declare class AdminController {
         isFeatured: boolean;
         isOnOffer: boolean;
         isNewArrival: boolean;
+        isInShipment: boolean;
         isPopularWine: boolean;
         requiresAgeVerification: boolean;
         id: number;
@@ -131,6 +133,7 @@ export declare class AdminController {
         isFeatured: boolean;
         isOnOffer: boolean;
         isNewArrival: boolean;
+        isInShipment: boolean;
         isPopularWine: boolean;
         requiresAgeVerification: boolean;
         id: number;

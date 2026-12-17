@@ -80,6 +80,7 @@ export declare class AdminService {
         rating: number;
         reviewCount: number;
         isNewArrival: boolean;
+        isInShipment: boolean;
         category: any;
         categoryId: number;
         subcategory: any;
@@ -97,6 +98,7 @@ export declare class AdminService {
         isFeatured: boolean;
         isOnOffer: boolean;
         isNewArrival: boolean;
+        isInShipment: boolean;
         isPopularWine: boolean;
         requiresAgeVerification: boolean;
         id: number;
@@ -149,6 +151,7 @@ export declare class AdminService {
         isFeatured: boolean;
         isOnOffer: boolean;
         isNewArrival: boolean;
+        isInShipment: boolean;
         isPopularWine: boolean;
         requiresAgeVerification: boolean;
         id: number;
