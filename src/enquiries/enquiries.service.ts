@@ -61,7 +61,7 @@ export class EnquiriesService {
       : '';
 
     await this.emailService.sendEmail({
-      to: 'bryanotieno09@gmail.com',
+      to: 'goldstandardcars2000@gmail.com',
       subject: `New Vehicle Enquiry — ${enquiry.productName} (#${enquiry.id})`,
       html: `
         <div style="font-family: Arial, sans-serif; line-height: 1.5; color: #111;">

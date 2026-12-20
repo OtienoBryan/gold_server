@@ -25,7 +25,7 @@ export class ResendEmailService {
   private getFromEmail() {
     return (
       this.configService.get<string>('RESEND_FROM_EMAIL')?.trim() ||
-      'bryanotieno09@gmail.com'
+      'goldstandardcars2000@gmail.com'
     );
   }
 

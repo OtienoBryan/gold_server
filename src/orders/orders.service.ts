@@ -205,7 +205,7 @@ export class OrdersService {
       createOrderDto.customerEmail ||
       (await this.userRepository.findOne({ where: { id: effectiveUserId } }))?.email;
 
-    const adminEmail = ['bryanotieno09@gmail.com', 'gitauj520@gmail.com'];
+    const adminEmail = ['goldstandardcars2000@gmail.com', 'gitauj520@gmail.com'];
     const itemsForEmail = response.items.map((i) => ({
       name: i.product.name,
       quantity: i.quantity,

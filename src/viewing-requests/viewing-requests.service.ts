@@ -79,7 +79,7 @@ export class ViewingRequestsService {
     const emailLine = r.customerEmail ? `<p style="margin:0 0 6px;"><b>Email:</b> ${r.customerEmail}</p>` : '';
 
     await this.emailService.sendEmail({
-      to: 'bryanotieno09@gmail.com',
+      to: 'goldstandardcars2000@gmail.com',
       subject: `New Viewing Request — ${r.productName} (#${r.id})`,
       html: `
         <div style="font-family: Arial, sans-serif; line-height: 1.5; color: #111;">
