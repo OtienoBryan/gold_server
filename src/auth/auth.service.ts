@@ -1,4 +1,4 @@
-import { Injectable, UnauthorizedException } from '@nestjs/common';
+import { Injectable, UnauthorizedException, BadRequestException } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
 import { JwtService } from '@nestjs/jwt';
@@ -50,6 +50,17 @@ export class AuthService {
         role: staff.role,
       },
     };
+  }
+
+  async changePassword(staffId: number, currentPassword: string, newPassword: string): Promise<void> {
+    const staff = await this.staffRepository.findOne({ where: { id: staffId } });
+    if (!staff) throw new UnauthorizedException('Staff not found');
+
+    const isValid = await bcrypt.compare(currentPassword, staff.password);
+    if (!isValid) throw new BadRequestException('Current password is incorrect');
+
+    staff.password = await bcrypt.hash(newPassword, 10);
+    await this.staffRepository.save(staff);
   }
 
   async validateToken(token: string): Promise<any> {

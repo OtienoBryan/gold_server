@@ -18,6 +18,7 @@ import { AuthModule } from './auth/auth.module';
 import { ReviewsModule } from './reviews/reviews.module';
 import { SlidersModule } from './sliders/sliders.module';
 import { EnquiriesModule } from './enquiries/enquiries.module';
+import { ViewingRequestsModule } from './viewing-requests/viewing-requests.module';
 
 @Module({
   imports: [
@@ -44,6 +45,7 @@ import { EnquiriesModule } from './enquiries/enquiries.module';
     ReviewsModule,
     SlidersModule,
     EnquiriesModule,
+    ViewingRequestsModule,
   ],
   controllers: [AppController],
   providers: [AppService],

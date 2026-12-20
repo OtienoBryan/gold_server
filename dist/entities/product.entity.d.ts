@@ -41,6 +41,7 @@ export declare class Product {
     isInShipment: boolean;
     isPopularWine: boolean;
     requiresAgeVerification: boolean;
+    showPrice: boolean;
     category: any;
     categoryId: number;
     subcategory: any;

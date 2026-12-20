@@ -92,6 +92,9 @@ export class Product {
   @Column({ default: false })
   requiresAgeVerification: boolean;
 
+  @Column({ default: false })
+  showPrice: boolean;
+
   @ManyToOne('Category', 'products')
   @JoinColumn({ name: 'categoryId' })
   category: any;

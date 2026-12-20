@@ -81,6 +81,7 @@ export declare class AdminService {
         reviewCount: number;
         isNewArrival: boolean;
         isInShipment: boolean;
+        showPrice: boolean;
         category: any;
         categoryId: number;
         subcategory: any;
@@ -133,6 +134,7 @@ export declare class AdminService {
         }>;
         rating: number;
         reviewCount: number;
+        showPrice: boolean;
         category: any;
         categoryId: number;
         subcategory: any;
@@ -186,6 +188,7 @@ export declare class AdminService {
         }>;
         rating: number;
         reviewCount: number;
+        showPrice: boolean;
         category: any;
         categoryId: number;
         subcategory: any;

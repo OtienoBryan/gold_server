@@ -38,6 +38,7 @@ let Product = class Product {
     isInShipment;
     isPopularWine;
     requiresAgeVerification;
+    showPrice;
     category;
     categoryId;
     subcategory;
@@ -146,6 +147,10 @@ __decorate([
     (0, typeorm_1.Column)({ default: false }),
     __metadata("design:type", Boolean)
 ], Product.prototype, "requiresAgeVerification", void 0);
+__decorate([
+    (0, typeorm_1.Column)({ default: false }),
+    __metadata("design:type", Boolean)
+], Product.prototype, "showPrice", void 0);
 __decorate([
     (0, typeorm_1.ManyToOne)('Category', 'products'),
     (0, typeorm_1.JoinColumn)({ name: 'categoryId' }),

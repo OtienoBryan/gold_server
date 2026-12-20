@@ -16,5 +16,6 @@ export declare class AuthService {
             role: any;
         };
     }>;
+    changePassword(staffId: number, currentPassword: string, newPassword: string): Promise<void>;
     validateToken(token: string): Promise<any>;
 }

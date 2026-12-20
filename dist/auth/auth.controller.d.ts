@@ -16,6 +16,12 @@ export declare class AuthController {
         };
     }>;
     getProfile(req: any): Promise<any>;
+    changePassword(req: any, body: {
+        currentPassword: string;
+        newPassword: string;
+    }): Promise<{
+        message: string;
+    }>;
     validateToken(body: {
         token: string;
     }): Promise<{

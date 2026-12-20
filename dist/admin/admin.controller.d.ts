@@ -63,6 +63,7 @@ export declare class AdminController {
         reviewCount: number;
         isNewArrival: boolean;
         isInShipment: boolean;
+        showPrice: boolean;
         category: any;
         categoryId: number;
         subcategory: any;
@@ -115,6 +116,7 @@ export declare class AdminController {
         }>;
         rating: number;
         reviewCount: number;
+        showPrice: boolean;
         category: any;
         categoryId: number;
         subcategory: any;
@@ -168,6 +170,7 @@ export declare class AdminController {
         }>;
         rating: number;
         reviewCount: number;
+        showPrice: boolean;
         category: any;
         categoryId: number;
         subcategory: any;

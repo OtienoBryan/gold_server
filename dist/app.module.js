@@ -27,6 +27,7 @@ const auth_module_1 = require("./auth/auth.module");
 const reviews_module_1 = require("./reviews/reviews.module");
 const sliders_module_1 = require("./sliders/sliders.module");
 const enquiries_module_1 = require("./enquiries/enquiries.module");
+const viewing_requests_module_1 = require("./viewing-requests/viewing-requests.module");
 let AppModule = class AppModule {
 };
 exports.AppModule = AppModule;
@@ -56,6 +57,7 @@ exports.AppModule = AppModule = __decorate([
             reviews_module_1.ReviewsModule,
             sliders_module_1.SlidersModule,
             enquiries_module_1.EnquiriesModule,
+            viewing_requests_module_1.ViewingRequestsModule,
         ],
         controllers: [app_controller_1.AppController],
         providers: [app_service_1.AppService],

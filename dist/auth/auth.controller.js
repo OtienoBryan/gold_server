@@ -28,6 +28,10 @@ let AuthController = class AuthController {
     async getProfile(req) {
         return req.user;
     }
+    async changePassword(req, body) {
+        await this.authService.changePassword(req.user.sub ?? req.user.id, body.currentPassword, body.newPassword);
+        return { message: 'Password changed successfully' };
+    }
     async validateToken(body) {
         const user = await this.authService.validateToken(body.token);
         if (!user) {
@@ -52,6 +56,16 @@ __decorate([
     __metadata("design:paramtypes", [Object]),
     __metadata("design:returntype", Promise)
 ], AuthController.prototype, "getProfile", null);
+__decorate([
+    (0, common_1.Post)('admin/change-password'),
+    (0, common_1.HttpCode)(200),
+    (0, common_1.UseGuards)(jwt_auth_guard_1.JwtAuthGuard),
+    __param(0, (0, common_1.Request)()),
+    __param(1, (0, common_1.Body)()),
+    __metadata("design:type", Function),
+    __metadata("design:paramtypes", [Object, Object]),
+    __metadata("design:returntype", Promise)
+], AuthController.prototype, "changePassword", null);
 __decorate([
     (0, common_1.Post)('admin/validate'),
     __param(0, (0, common_1.Body)()),

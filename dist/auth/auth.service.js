@@ -89,6 +89,16 @@ let AuthService = class AuthService {
             },
         };
     }
+    async changePassword(staffId, currentPassword, newPassword) {
+        const staff = await this.staffRepository.findOne({ where: { id: staffId } });
+        if (!staff)
+            throw new common_1.UnauthorizedException('Staff not found');
+        const isValid = await bcrypt.compare(currentPassword, staff.password);
+        if (!isValid)
+            throw new common_1.BadRequestException('Current password is incorrect');
+        staff.password = await bcrypt.hash(newPassword, 10);
+        await this.staffRepository.save(staff);
+    }
     async validateToken(token) {
         try {
             const payload = this.jwtService.verify(token);
